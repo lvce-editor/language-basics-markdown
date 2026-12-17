@@ -182,14 +182,7 @@ export const tokenizeLine = (line, lineState) => {
           const tokenLength = next[0].length
           const linkUrl = next[1]
           index += tokenLength
-          tokens.push(
-            TokenType.Punctuation,
-            1,
-            TokenType.MarkdownLinkUrl,
-            linkUrl.length,
-            TokenType.Punctuation,
-            1,
-          )
+          tokens.push(TokenType.Punctuation, 1, TokenType.MarkdownLinkUrl, linkUrl.length, TokenType.Punctuation, 1)
           continue
         } else if ((next = part.match(RE_ANGLE_BRACKET_OPEN_TAG))) {
           token = TokenType.PunctuationTag
