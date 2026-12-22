@@ -100,7 +100,7 @@ const RE_WHITESPACE = /^\s+/
 const RE_WORD = /^[^\s]+/
 const RE_HEADING = /^\#.*/s
 const RE_TRIPLE_BACKTICK = /^`{3,}/
-const RE_TRIPLE_QUOTED_STRING_CONTENT = /[^`]+/s
+const RE_TRIPLE_QUOTED_STRING_CONTENT = /^[^`]+/s
 const RE_STRING_ESCAPE = /^\\./
 const RE_LINK = /^\[([^\[\]\\]+?)\]\((.*)\)/
 const RE_ANYTHING_UNTIL_END = /^.+/s
@@ -438,7 +438,7 @@ export const tokenizeLine = (line, lineState) => {
           embeddedLanguageStart = Math.min(embeddedLanguageStart, index)
           embeddedLanguageEnd = index + next[0].length
         } else if ((next = part.match(RE_QUOTE_BACKTICK))) {
-          token = TokenType.Text
+          token = TokenType.String
           state = State.AfterTripleBackTickAfterLanguageId
           embeddedLanguageEnd = index + next[0].length
         } else {

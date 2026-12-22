@@ -4,7 +4,7 @@ NewLine
 String
 String
 String
-Text
+String
 NewLine
 PunctuationString
 NewLine
