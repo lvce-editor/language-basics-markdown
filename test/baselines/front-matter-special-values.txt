@@ -1,0 +1,15 @@
+Punctuation
+NewLine
+String
+NewLine
+String
+NewLine
+String
+NewLine
+String
+NewLine
+Punctuation
+NewLine
+NewLine
+Text
+NewLine
