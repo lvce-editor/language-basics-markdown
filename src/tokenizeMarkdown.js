@@ -412,7 +412,7 @@ export const tokenizeLine = (line, lineState) => {
           embeddedLanguage = ''
           embeddedLanguageStart = 0
           embeddedLanguageEnd = 0
-        } else if ((next = part.match(RE_TEXT))) {
+        } else if ((next = part.match(RE_ANYTHING_UNTIL_END))) {
           token = TokenType.String
           state = State.AfterTripleDash
           embeddedLanguage = 'yaml'
